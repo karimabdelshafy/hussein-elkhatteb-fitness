@@ -71,6 +71,7 @@ img{max-width:100%;display:block}
 .btn:active{transform:scale(.98)}
 .btn-lime{background:linear-gradient(135deg,var(--lime),var(--lime2));color:#141a08;box-shadow:0 10px 34px rgba(163,230,53,.32)}
 .btn-fb{background:var(--fb);color:#fff;box-shadow:0 10px 30px rgba(24,119,242,.35)}
+.btn-msg{background:linear-gradient(135deg,#0099ff,#7b2ff7 60%,#f107a3);color:#fff;box-shadow:0 10px 30px rgba(123,47,247,.38)}
 .btn-ghost{background:rgba(255,255,255,.06);border-color:var(--line2);color:var(--text);backdrop-filter:blur(6px)}
 .btn svg{width:21px;height:21px;flex:none}
 .hero-facts{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:30px;color:var(--muted);font-size:.98rem}
@@ -236,9 +237,9 @@ footer a{color:var(--lime);font-weight:600;display:inline-block;padding:6px 4px}
       عشان توصل لهدفك بخطة واضحة ومتابعة مستمرة من غير ما تلف وتدوّر.</p>
     <div class="hero-cta">
       <a class="btn btn-lime" href="#plans">شوف باقات الاشتراك</a>
-      <a class="btn btn-fb" href="https://www.facebook.com/HusseinElkhatteb.1997?mibextid=ZbWKwL" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5Z"/></svg>
-        صفحة الكابتن على فيسبوك
+      <a class="btn btn-msg js-msg-link" href="https://m.me/HusseinElkhatteb.1997" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.4c-1.5 0-3-.4-4.2-1.1L3 20l1.2-5.1A8.4 8.4 0 1 1 21 11.5Z"/><path d="m8 13.5 2.5-2.7 2 1.8 3.5-3.6-2.5 2.7-2-1.8z" fill="currentColor" stroke="none"/></svg>
+        ابعت للكابتن على ماسينجر
       </a>
     </div>
     <div class="hero-facts">
@@ -280,7 +281,7 @@ footer a{color:var(--lime);font-weight:600;display:inline-block;padding:6px 4px}
   <section id="plans" aria-labelledby="plans-h">
     <div class="sec-head">
       <h2 id="plans-h">باقات <span class="lime">الاشتراك</span></h2>
-      <p>اختار الباقة اللي تناسبك، وبعدين ابعت للكابتن على فيسبوك عشان تبدأ.</p>
+      <p>اختار الباقة اللي تناسبك، وبعدين دوس حجز — هيفتحلك ماسينجر على طول ورسالة الحجز جاهزة.</p>
     </div>
 
     <div class="plans" role="radiogroup" aria-label="اختار باقة الاشتراك">
@@ -331,7 +332,7 @@ footer a{color:var(--lime);font-weight:600;display:inline-block;padding:6px 4px}
       <article class="step">
         <div class="num">02</div>
         <h3>ابعت للكابتن</h3>
-        <p>كلّم الكابتن حسين على صفحته في فيسبوك وقوله على الباقة اللي اخترتها، وما تنساش خصم الحجز من هنا.</p>
+        <p>دوس زرار الحجز، هيفتحلك ماسينجر الكابتن حسين على طول ورسالة الحجز بالباقة اللي اخترتها جاهزة — دوس إرسال بس.</p>
       </article>
       <article class="step">
         <div class="num">03</div>
@@ -343,20 +344,20 @@ footer a{color:var(--lime);font-weight:600;display:inline-block;padding:6px 4px}
 
   <div class="final">
     <h2>جاهز تبدأ <span class="lime">بجد؟</span></h2>
-    <p>انسخ رسالة الحجز وابعتها للكابتن على فيسبوك، أو ادخل على صفحته على طول.</p>
+    <p>دوس الزرار وهيفتحلك ماسينجر الكابتن على طول ورسالة الحجز جاهزة، دوس إرسال وخلاص.</p>
     <div class="msg-preview">
       <small>رسالة الحجز بتاعتك:</small>
       <span id="msgText"></span>
     </div>
     <div class="hero-cta">
-      <button type="button" class="btn btn-lime" id="copyBtn">
+      <a class="btn btn-msg js-msg-link" href="https://m.me/HusseinElkhatteb.1997" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.4c-1.5 0-3-.4-4.2-1.1L3 20l1.2-5.1A8.4 8.4 0 1 1 21 11.5Z"/><path d="m8 13.5 2.5-2.7 2 1.8 3.5-3.6-2.5 2.7-2-1.8z" fill="currentColor" stroke="none"/></svg>
+        احجز على ماسينجر — الرسالة جاهزة
+      </a>
+      <button type="button" class="btn btn-ghost" id="copyBtn">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
         انسخ رسالة الحجز
       </button>
-      <a class="btn btn-fb" href="https://www.facebook.com/HusseinElkhatteb.1997?mibextid=ZbWKwL" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5Z"/></svg>
-        ابعت للكابتن على فيسبوك
-      </a>
     </div>
     <p class="copied" id="copied" role="status" aria-live="polite"></p>
   </div>
@@ -374,7 +375,7 @@ footer a{color:var(--lime);font-weight:600;display:inline-block;padding:6px 4px}
       <small id="barLabel">باقة 3 شهور</small>
       <b id="barPrice">1300 جنيه</b>
     </div>
-    <a class="btn btn-lime" href="https://www.facebook.com/HusseinElkhatteb.1997?mibextid=ZbWKwL" target="_blank" rel="noopener">احجز دلوقتي من فيسبوك</a>
+    <a class="btn btn-msg js-msg-link" href="https://m.me/HusseinElkhatteb.1997" target="_blank" rel="noopener">احجز على ماسينجر دلوقتي</a>
   </div>
 </div>
 
@@ -392,6 +393,22 @@ footer a{color:var(--lime);font-weight:600;display:inline-block;padding:6px 4px}
   var barLabel = document.getElementById("barLabel");
   var barPrice = document.getElementById("barPrice");
   var copied = document.getElementById("copied");
+  var msgLinks = document.querySelectorAll(".js-msg-link");
+
+  function messengerUrl(){
+    return "https://m.me/HusseinElkhatteb.1997?text=" + encodeURIComponent(plans[current].msg);
+  }
+  function copyText(text, done, fail){
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, fail);
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy") ? done() : fail(); } catch(e){ fail(); }
+      document.body.removeChild(ta);
+    }
+  }
 
   function render(){
     cards.forEach(function(card){
@@ -401,6 +418,7 @@ footer a{color:var(--lime);font-weight:600;display:inline-block;padding:6px 4px}
       card.querySelector(".pick-label").textContent = on ? "دي الباقة المختارة" : "اختار الباقة دي";
     });
     msgText.textContent = plans[current].msg;
+    msgLinks.forEach(function(link){ link.href = messengerUrl(); });
     barLabel.textContent = plans[current].label;
     barPrice.textContent = plans[current].price;
     copied.textContent = "";
@@ -412,19 +430,17 @@ footer a{color:var(--lime);font-weight:600;display:inline-block;padding:6px 4px}
       if (e.key === "Enter" || e.key === " ") { e.preventDefault(); choose(); }
     });
   });
+  /* Messenger may not prefill the text on every device, so copy it too:
+     if the box opens empty, the visitor just pastes. */
+  msgLinks.forEach(function(link){
+    link.addEventListener("click", function(){
+      copyText(plans[current].msg, function(){}, function(){});
+    });
+  });
   document.getElementById("copyBtn").addEventListener("click", function(){
-    var text = plans[current].msg;
-    function done(){ copied.textContent = "اتنسخت ✅ الصقها في رسالة للكابتن على فيسبوك."; }
-    function fail(){ copied.textContent = "انسخ الرسالة اللي فوق يدوي وابعتها للكابتن على فيسبوك."; }
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(done, fail);
-    } else {
-      var ta = document.createElement("textarea");
-      ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
-      document.body.appendChild(ta); ta.select();
-      try { document.execCommand("copy") ? done() : fail(); } catch(e){ fail(); }
-      document.body.removeChild(ta);
-    }
+    copyText(plans[current].msg,
+      function(){ copied.textContent = "اتنسخت ✅ الصقها في رسالة للكابتن على ماسينجر."; },
+      function(){ copied.textContent = "انسخ الرسالة اللي فوق يدوي وابعتها للكابتن على ماسينجر."; });
   });
   render();
 })();
